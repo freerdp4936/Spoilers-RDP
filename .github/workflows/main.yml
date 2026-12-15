@@ -7,7 +7,7 @@ jobs:
   secure-rdp:
     # Agar aapne GitHub par custom 32GB RAM wala runner khareeda hai, 
     # to 'windows-latest' ko uske naam se replace kar dein.
-    runs-on: windows-11
+    runs-on: windows-latest 
     timeout-minutes: 359
 
     steps:
