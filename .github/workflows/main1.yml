@@ -22,7 +22,7 @@ jobs:
           tzutil /s "Singapore Standard Time"
           powercfg -change -monitor-timeout-ac 1
           powercfg -change -monitor-timeout-dc 1
-          net user runneradmin Cloud@495314 
+          net user runneradmin Cloud@999999
           Set-LocalUser -Name "runneradmin" -PasswordNeverExpires $true 
           Add-LocalGroupMember -Group "Remote Desktop Users" -Member "runneradmin"
           choco install discord.install
@@ -71,7 +71,7 @@ jobs:
           
           echo [SUCCESS] Valid ID found: %ID%
           echo [INFO] Setting password for Full Access...
-          echo Cloud@495314 | "%adPath%" --set-password _full_access
+          echo Cloud@999999 | "%adPath%" --set-password _full_access
           
           echo ANYDESK_ID=%ID% >> %GITHUB_ENV%
 
@@ -83,7 +83,7 @@ jobs:
           Write-Host "ANYDESK READY"
           Write-Host "ID: $env:ANYDESK_ID"
           Write-Host "User: runneradmin"
-          Write-Host "Password: Cloud@495314"
+          Write-Host "Password: Cloud@999999"
           Write-Host "========================================"
           
           
