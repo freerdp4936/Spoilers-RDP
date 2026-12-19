@@ -36,9 +36,9 @@ jobs:
           # Set Custom Credentials
           $password = "Cloud@999999"
           $securePass = ConvertTo-SecureString $password -AsPlainText -Force
+
           net user runneradmin /random
           tsdiscon
-
           tzutil /s "Singapore Standard Time"
           powercfg -change -monitor-timeout-ac 1
           powercfg -change -monitor-timeout-dc 1
